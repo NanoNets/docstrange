@@ -10,6 +10,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Platform](https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20windows-lightgrey)](https://pypi.org/project/docstrange/)
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/NanoNets/docstrange/graphs/commit-activity)
+[![How many people are in this repo's coffeehouse room right now](https://coffeehouse.trailhq.workers.dev/rooms/319bb7a818fe6dd2d8e20e84/badge/xgI8POJlQRc2ZhYblSGXss)](https://coffeehouse.trailhq.com/open?repo=NanoNets/docstrange)
 
 > 🚀 **[Try DocStrange Online →](https://docstrange.nanonets.com/)**
 
